@@ -14,7 +14,7 @@ Windows용 Python 매크로 프로그램입니다. 마우스·키보드 입력�
 ## 설치 및 실행
 
 ```powershell
-git clone https://github.com/YOUR_USERNAME/universal-macro.git
+git clone https://github.com/furss123/universal-macro.git
 cd universal-macro
 pip install -r requirements.txt
 python main.py
